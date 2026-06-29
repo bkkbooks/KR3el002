@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR3el002/v1
+canonical_location: https://kanripo.org/bkk/KR3el002/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 接骨手法
+  identifiers:
+    krp: KR3el002
+  tags:
+    kr-categories: KR3el
+  source:
+    repository: tls-texts
+    path: data/tls/KR3el002.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - seq: 0
+    filename: KR3el002_000.yaml
+    hash: sha256:b0a05b1988ab946487c6e305a918d919370f5b8f3052bda443a37227a85d94df
+  markers:
+  - seq: 0
+    role: markers
+    filename: assets/KR3el002_000.markers.yaml
+    hash: sha256:a1f021346ee285137515c168f083508d2aae52719ba0a24a4e1f734abbe1c264
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3el002_jc_000-d2.h1s1
+    span:
+    - body
+    - 0
+    - 1122
+  label: 正文
+  type: section
+  level: 1
+hash: sha256:2268fce33a793250a17b5cb89e6ee1d138d5242859dcee7e74e6dba3ebd6cfd8
