@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3el002/v1
 canonical_location: https://kanripo.org/bkk/KR3el002/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 接骨手法
   identifiers:
@@ -16,14 +16,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - seq: 0
-    filename: KR3el002_000.yaml
-    hash: sha256:b0a05b1988ab946487c6e305a918d919370f5b8f3052bda443a37227a85d94df
+  - {seq: 0, filename: KR3el002_000.yaml, hash: 'sha256:6cb9e1111697a8d6b063d54a358885e7139aa3c65669a1654b0b5b7eeaefcfdd'}
   markers:
-  - seq: 0
-    role: markers
-    filename: assets/KR3el002_000.markers.yaml
-    hash: sha256:a1f021346ee285137515c168f083508d2aae52719ba0a24a4e1f734abbe1c264
+  - {seq: 0, role: markers, filename: assets/KR3el002_000.markers.yaml, hash: 'sha256:404b1f354a0cd8afe9ba7c220741538a122b8e57ab2ac20f53de3500608cbefc'}
 table_of_contents:
 - ref:
     seq: 0
@@ -35,4 +30,7 @@ table_of_contents:
   label: 正文
   type: section
   level: 1
-hash: sha256:2268fce33a793250a17b5cb89e6ee1d138d5242859dcee7e74e6dba3ebd6cfd8
+hash: sha256:98343625e9810a8a5be90dfaaa45393b123ef27f38bbe901176128a009f17461
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

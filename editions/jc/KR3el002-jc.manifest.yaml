@@ -20,7 +20,13 @@ assets:
   markers:
   - {seq: 0, role: markers, filename: assets/KR3el002_000-jc.markers.yaml, hash: 'sha256:742c96ae43ab7cc22bf943b065df61d8222472c6e8493ec52f2c587c0a6bf58e'}
 table_of_contents:
-- ref: {seq: 0, marker_id: KR3el002_jc_000-d2.h1s1, span: [body, 0, 1122]}
+- ref:
+    seq: 0
+    marker_id: KR3el002_jc_000-d2.h1s1
+    span:
+    - body
+    - 0
+    - 1122
   label: 正文
   type: section
   level: 1
